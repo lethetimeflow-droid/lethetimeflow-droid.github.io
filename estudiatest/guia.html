@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de usuario · EstudiaTest</title>
+<style>
+*{box-sizing:border-box}:root{color-scheme:light dark;--t:#1b1d2a;--g:#5b6072;--f:#fff;--s:#f3f4fc;--l:#dcdeea;--a:#3d46c2}
+@media(prefers-color-scheme:dark){:root{--t:#eceefa;--g:#a9aec4;--f:#14162b;--s:#1d2040;--l:#33375c;--a:#9aa2ff}}
+body{margin:0;background:var(--f);color:var(--t);font:17px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif}
+header{background:var(--s);border-bottom:1px solid var(--l)}header div,main,footer{max-width:760px;margin:0 auto;padding:20px}
+header strong{font-size:19px}nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:6px}nav a{color:var(--a);font-weight:500;font-size:16px}nav a[aria-current]{color:var(--t);text-decoration:none}
+h1{font-size:32px;line-height:1.2;margin:18px 0 6px}h2{font-size:22px;line-height:1.3;margin:34px 0 8px}h3{font-size:18px;margin:22px 0 4px}p{margin:0 0 14px}.fecha{color:var(--g)}a{color:var(--a);overflow-wrap:anywhere}
+li{margin:0 0 6px}code{font-size:.9em;background:var(--s);padding:1px 5px;border-radius:4px}
+.tabla{overflow-x:auto;margin:0 0 18px}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--l)}
+details{border-bottom:1px solid var(--l);padding:12px 0}summary{font-weight:600;cursor:pointer}details p{margin:8px 0 0}
+footer{color:var(--g);font-size:15px;border-top:1px solid var(--l);margin-top:36px}
+</style>
+</head>
+<body>
+<header><div><strong>EstudiaTest</strong><nav><a href="soporte.html">Soporte</a><a href="guia.html" aria-current="page">Guía de usuario</a><a href="privacidad.html">Privacidad</a></nav></div></header>
+<main>
+<h1>Guía de usuario</h1>
+<p class="fecha">Cómo usar EstudiaTest en iPhone, iPad y Mac</p>
+<p>EstudiaTest te ayuda a aprender haciendo test con tus propias preguntas. Todo se guarda en tu dispositivo: no hace falta registrarse ni tener conexión a Internet.</p>
+<p>La aplicación tiene cinco secciones: <strong>Inicio</strong>, <strong>Mis bancos</strong>, <strong>Realizar test</strong>, <strong>Repasar</strong> y <strong>Estadísticas</strong>. En el iPhone están en la barra inferior y los ajustes se abren con la rueda dentada de Inicio. En el iPad y el Mac están en la barra lateral, junto con tus bancos.</p>
+<h2>1. Añade tus preguntas</h2>
+<p>Las preguntas se guardan en <strong>bancos</strong>. Puedes tener uno por asignatura, por curso, por examen o como prefieras. Dentro de cada banco se organizan por asignatura y tema.</p>
+<h3>Importarlas desde un archivo</h3>
+<p>Es lo más rápido si tienes muchas.</p>
+<ol>
+<li>Pulsa <strong>Importar</strong> en Inicio, o el botón <strong>+</strong> de Mis bancos.</li>
+<li>La primera vez, guarda la <strong>Plantilla de Excel</strong>. Ábrela, escribe una pregunta en cada fila y guárdala.</li>
+<li>Pulsa <strong>Elegir archivo</strong> y selecciónala.</li>
+<li>Revisa la vista previa: verás cuántas preguntas están listas, cuáles se repiten y qué filas tienen errores, con el motivo de cada uno.</li>
+<li>Elige si quieres guardarlas en un banco nuevo o en uno que ya tengas y pulsa <strong>Importar</strong>.</li>
+</ol>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Columna</th>
+<th>¿Obligatoria?</th>
+<th>Qué escribir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asignatura</td>
+<td>Sí</td>
+<td>El nombre de la asignatura o materia</td>
+</tr>
+<tr>
+<td>Tema</td>
+<td>No</td>
+<td>Sirve para agrupar preguntas y ver resultados por tema</td>
+</tr>
+<tr>
+<td>Pregunta</td>
+<td>Sí</td>
+<td>El enunciado</td>
+</tr>
+<tr>
+<td>Respuesta A y Respuesta B</td>
+<td>Sí</td>
+<td>Las dos primeras respuestas</td>
+</tr>
+<tr>
+<td>Respuesta C, D y E</td>
+<td>No</td>
+<td>Hasta cinco respuestas, sin dejar huecos entre ellas</td>
+</tr>
+<tr>
+<td>Respuesta correcta</td>
+<td>Sí</td>
+<td>La letra: A, B, C, D o E, en mayúscula o minúscula</td>
+</tr>
+<tr>
+<td>Explicación</td>
+<td>No</td>
+<td>Se muestra al corregir la pregunta</td>
+</tr>
+<tr>
+<td>Referencia</td>
+<td>No</td>
+<td>Un libro, un artículo o un enlace</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las filas con errores no se importan. Corrígelas en el archivo y vuelve a importarlo: las preguntas que ya guardaste se reconocen como repetidas y no se duplican. Importar nunca borra ni cambia las preguntas que ya tienes.</p>
+<p>Se admiten archivos de Excel (<code>.xlsx</code>), CSV y JSON de hasta 40 MB y 50.000 preguntas. Si tu Excel tiene contraseña o es del formato antiguo <code>.xls</code>, guárdalo antes como <code>.xlsx</code> sin contraseña.</p>
+<h3>Escribirlas una a una</h3>
+<p>Pulsa <strong>Crear pregunta</strong>. Rellena el enunciado y entre dos y cinco respuestas, y toca el círculo de la correcta. Con <strong>Guardar y crear otra</strong> se conservan el banco, la asignatura y el tema para que puedas seguir escribiendo.</p>
+<h2>2. Organiza tus bancos</h2>
+<p>Entra en un banco para ver sus preguntas y tu progreso. Desde ahí puedes:</p>
+<ul>
+<li><strong>Buscar</strong> cualquier palabra, sin preocuparte de tildes ni mayúsculas.</li>
+<li><strong>Filtrar</strong> por tema o ver solo las favoritas, las falladas, las no contestadas o las que toca repasar, y <strong>ordenar</strong> la lista.</li>
+<li>Tocar una pregunta para verla entera, editarla, duplicarla, moverla, borrarla o marcarla con una estrella.</li>
+<li>Abrir el menú de opciones (el círculo con tres puntos) para <strong>seleccionar varias preguntas</strong> a la vez, cambiar el nombre de <strong>asignaturas y temas</strong>, y <strong>renombrar, duplicar, exportar o eliminar</strong> el banco.</li>
+</ul>
+<p>Antes de borrar algo, la aplicación siempre pide confirmación.</p>
+<h2>3. Haz un test</h2>
+<p>En <strong>Realizar test</strong> eliges:</p>
+<ul>
+<li><strong>El modo.</strong> En <strong>Estudio</strong> ves si has acertado, y la explicación, después de cada respuesta. En <strong>Examen</strong> puedes cambiar las respuestas, dejar preguntas en blanco y marcarlas para revisarlas, y la corrección aparece al entregar.</li>
+<li><strong>Los bancos y temas.</strong> Uno, varios o todos.</li>
+<li><strong>Qué preguntas incluir.</strong> Todas, o solo las falladas, las no contestadas o las favoritas.</li>
+<li><strong>Cuántas preguntas</strong>, si salen desordenadas, si se desordenan las respuestas y si quieres un límite de tiempo.</li>
+</ul>
+<p>Una pregunta nunca sale dos veces en el mismo test. Las preguntas con respuestas como «Todas las anteriores» mantienen siempre su orden, para que sigan teniendo sentido.</p>
+<h3>Durante el test</h3>
+<ul>
+<li>Cada respuesta se guarda en cuanto la eliges. Puedes salir con <strong>Guardar y salir</strong>, o cerrar la aplicación, y continuar después desde Inicio.</li>
+<li>El botón de la cuadrícula muestra todas las preguntas y te lleva a cualquiera. En el iPad y el Mac está siempre a la vista.</li>
+<li>En el modo examen, toca otra vez la respuesta elegida si quieres dejarla en blanco. La bandera marca la pregunta para revisarla.</li>
+<li>Si pusiste límite de tiempo, el test se entrega solo cuando se acaba. El tiempo solo corre mientras tienes el test en pantalla.</li>
+</ul>
+<h3>Al terminar</h3>
+<p>Verás tu porcentaje, las correctas, las incorrectas, las que dejaste en blanco y el tiempo empleado. Más abajo puedes revisar cada pregunta con su explicación. Con <strong>Repetir</strong> haces otra vez el test completo o solo las que fallaste.</p>
+<p>El porcentaje del test cuenta todas las preguntas, también las que dejaste en blanco. Si hay alguna en blanco, verás además el porcentaje sobre las que contestaste.</p>
+<h2>4. Repasa cada día</h2>
+<p><strong>Repasar</strong> te dice qué preguntas conviene ver hoy. Cada pregunta tiene un nivel del 1 al 7:</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vuelve al cabo de</td>
+<td>1 día</td>
+<td>3 días</td>
+<td>7 días</td>
+<td>14 días</td>
+<td>30 días</td>
+<td>60 días</td>
+<td>120 días</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Si la aciertas cuando toca, sube de nivel y tarda más en volver.</li>
+<li>Si la fallas, regresa al nivel 1 y la repasas al día siguiente.</li>
+<li>Si la aciertas antes de tiempo o la dejas en blanco, su fecha no cambia.</li>
+</ul>
+<p>También puedes repasar las falladas, las que más te cuestan (menos de un 70 % de aciertos), las que nunca has contestado y las favoritas.</p>
+<p>Si quieres empezar de cero, usa <strong>Reiniciar todo el progreso</strong>. No borra las preguntas ni el historial.</p>
+<h2>5. Mira cómo avanzas</h2>
+<p><strong>Estadísticas</strong> muestra tus aciertos, tu evolución, el tiempo de estudio, los resultados por asignatura y tema, y las preguntas que más fallas. Puedes elegir el periodo, el banco, la asignatura y el tema.</p>
+<ul>
+<li>El porcentaje de aciertos se calcula sobre las preguntas que has contestado.</li>
+<li>Una pregunta se considera <strong>dominada</strong> cuando la has acertado en varios repasos separados y ha llegado al nivel 5.</li>
+<li>En <strong>Historial</strong> están todos tus test. Los resultados no cambian aunque después edites o borres las preguntas.</li>
+</ul>
+<h2>6. Guarda copias y cambia de dispositivo</h2>
+<p>En <strong>Ajustes &gt; Copias de seguridad</strong> puedes crear un archivo con todo: bancos, preguntas, favoritas, historial, progreso y ajustes. Guárdalo fuera del dispositivo, por ejemplo en iCloud Drive o en un disco externo.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Quiero</th>
+<th>Cómo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pasar <strong>todo</strong> a otro iPhone, iPad o Mac</td>
+<td>Crea una copia, envíala (por ejemplo, con AirDrop) y, en el otro dispositivo, usa <strong>Restaurar una copia</strong></td>
+</tr>
+<tr>
+<td>Pasar <strong>un solo banco</strong></td>
+<td>Abre su menú, elige <strong>Exportar</strong> y <strong>JSON</strong>, envía el archivo e impórtalo en el otro dispositivo</td>
+</tr>
+<tr>
+<td>Editar un banco en Excel</td>
+<td>Expórtalo a <strong>Excel</strong>, haz los cambios e impórtalo en un <strong>banco nuevo</strong>. El progreso de las preguntas no pasa al banco nuevo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Restaurar una copia <strong>sustituye</strong> todo lo que tengas. Antes de hacerlo, la aplicación comprueba que la copia está completa y guarda otra de tus datos actuales, que encontrarás en <strong>Copias automáticas</strong>.</p>
+<p>EstudiaTest no sincroniza los dispositivos entre sí: cada uno tiene sus propios datos.</p>
+<h2>7. Ajustes</h2>
+<ul>
+<li><strong>Tema</strong> claro, oscuro o automático.</li>
+<li>Cuántas preguntas se proponen en cada test y en cada repaso.</li>
+<li>Si se desordenan las respuestas.</li>
+<li>Copias de seguridad, reinicio del progreso, guía rápida, privacidad y soporte.</li>
+</ul>
+<h2>8. Atajos de teclado</h2>
+<p>Funcionan en el Mac y en un iPad con teclado.</p>
+<div class="tabla"><table>
+<thead>
+<tr>
+<th>Atajo</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>⌘N</td>
+<td>Nueva pregunta</td>
+</tr>
+<tr>
+<td>⇧⌘N</td>
+<td>Nuevo banco</td>
+</tr>
+<tr>
+<td>⌘I</td>
+<td>Importar preguntas</td>
+</tr>
+<tr>
+<td>⌘T</td>
+<td>Preparar un test</td>
+</tr>
+<tr>
+<td>⌘R</td>
+<td>Empezar el repaso de hoy</td>
+</tr>
+<tr>
+<td>⌘1 a ⌘5</td>
+<td>Cambiar de sección</td>
+</tr>
+<tr>
+<td>1 a 5</td>
+<td>Elegir la respuesta A a E durante un test</td>
+</tr>
+<tr>
+<td>← y →</td>
+<td>Pregunta anterior y siguiente</td>
+</tr>
+<tr>
+<td>M</td>
+<td>Marcar la pregunta para revisarla (modo examen)</td>
+</tr>
+</tbody>
+</table></div>
+</main>
+<footer>© 2026 EstudiaTest</footer>
+</body>
+</html>
